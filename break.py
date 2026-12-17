@@ -5,7 +5,7 @@
 #       print(i)
 
 for i in range(1,21):
-   if i == 2:
+   if i == 7:
       continue
    else:
       print(i)
