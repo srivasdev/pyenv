@@ -19,7 +19,7 @@
 # for i in a:
 #     print(i)
 
-a =  range(8,4,8)
+a =  range(8,6,8)
 for i in a:
     print(i)
 
