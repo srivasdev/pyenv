@@ -7,5 +7,5 @@ print(a+b)
 print(a*b)
 
 print(a*5)
-print(a**54)
+print(a**21)
 
